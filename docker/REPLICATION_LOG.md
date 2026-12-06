@@ -10,7 +10,7 @@ ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/run_demo.sh, docker/summarize.py
 base_image: ubuntu:18.04
-gpu_required: no
+gpu_required: "no"
 data: bundled (data/2D/*.g2o, 16 planar pose graphs)
 demo: CPL-Sync and the bundled SE-Sync on all 16 bundled 2D g2o datasets; table of f*, duality gap, lambda_min, iterations, RTR/total time vs paper Table I; RESULT line
 run_command: docker build --progress=plain -t osrr/fantaosha__cpl-sync:demo . && docker run --rm --name osrr_cplsync osrr/fantaosha__cpl-sync:demo
@@ -20,7 +20,7 @@ fixes: none to the code; out-of-source Release build; summary parser takes the l
 image_size: 421 MB
 build_minutes: 1
 work_minutes: 35
-date: 2026-12-05
+date: "2026-12-05"
 ---
 
 ## Summary
