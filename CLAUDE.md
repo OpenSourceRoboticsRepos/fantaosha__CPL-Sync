@@ -38,3 +38,10 @@ corresponds to the time *without* the check).
 - `docker run --rm --name osrr_cplsync osrr/fantaosha__cpl-sync:demo` runs CPL-Sync and SE-Sync on all 16 2D datasets
   (~1 min), prints a table vs the paper's Table I and `[demo] RESULT: PASS` if every CPL-Sync run is certified.
 - Env vars: `DATASETS`, `ALGS` ("CPL SE"), `TIMEOUT` (s per run). CPU-only; no GPU used.
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/fantaosha__cpl-sync:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/fantaosha__cpl-sync:demo osrr/fantaosha__cpl-sync:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
