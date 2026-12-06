@@ -104,7 +104,8 @@ iterations (inner tCG iterations). RTR is the time spent in RTR. noeig is the to
 
 ## How to reproduce
 ```
-cd /data/ecervera/OSRR/IROS/2019/repos/fantaosha__CPL-Sync
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/fantaosha__CPL-Sync.git
+cd fantaosha__CPL-Sync
 docker build --progress=plain -t osrr/fantaosha__cpl-sync:demo .
 docker run --rm --name osrr_cplsync osrr/fantaosha__cpl-sync:demo
 # subset / single run:
